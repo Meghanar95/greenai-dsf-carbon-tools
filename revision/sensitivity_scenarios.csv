@@ -1,0 +1,17 @@
+n_gpu,tool_min,tool_max,tool_min_name,single_max,single_min,lowE,variant
+72,88.0,100.0,Eco2AI,36.0,1.0,31.0,"main distributions, seed 7 (scenarios from mean)"
+81,84.0,100.0,ML CO2 Impact,36.0,0.0,36.0,seed 11
+80,93.0,100.0,Eco2AI,30.0,1.0,28.000000000000004,seed 23
+81,90.0,100.0,Eco2AI,28.999999999999996,3.0,27.0,seed 42
+78,89.0,100.0,Eco2AI,27.0,0.0,27.0,seed 101
+79,86.0,100.0,Eco2AI,42.0,0.0,38.0,seed 2026
+49,90.0,100.0,ML CO2 Impact,40.0,1.0,38.0,GPU probability 0.3
+97,92.0,100.0,Green Algorithms,27.0,0.0,26.0,GPU probability 0.9
+78,92.0,100.0,Eco2AI,33.0,1.0,33.0,budget USD 20-200
+70,91.0,100.0,Eco2AI,38.0,2.0,34.0,budget USD 100-2000
+76,94.0,100.0,Green Algorithms,40.0,3.0,40.0,accuracy margin 0.5-3 points
+71,85.0,100.0,Eco2AI,39.0,1.0,39.0,accuracy margin 3-15 points
+72,88.0,100.0,Eco2AI,52.0,3.0,50.0,volume 10^3-10^5
+72,93.0,100.0,Eco2AI,28.000000000000004,2.0,28.000000000000004,volume 10^5-10^7
+83,90.0,100.0,Green Algorithms,56.99999999999999,0.0,56.99999999999999,extreme weights (Dirichlet 0.3)
+80,92.0,100.0,Eco2AI,27.0,0.0,24.0,near-equal weights (Dirichlet 5)

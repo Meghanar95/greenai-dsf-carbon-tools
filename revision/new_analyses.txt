@@ -1,0 +1,77 @@
+generated 137 kept 100 rejected gpu 0 rejected cpu-only 37
+
+## regret 4 dp
+                   same_decision  feasible  regret         E
+tool                                                       
+reference                 100.0     100.0   0.000  286.8030
+CodeCarbon                 99.0     100.0   0.000  286.5035
+Eco2AI                     88.0     100.0   0.002  293.6264
+CarbonTracker              99.0     100.0   0.000  286.8039
+ML CO2 Impact              90.0     100.0   0.002  263.2680
+Green Algorithms           91.0     100.0   0.002  263.2171
+
+## agreement by hardware availability
+gpu               False  True 
+tool                          
+CarbonTracker     100.0   99.0
+CodeCarbon        100.0   99.0
+Eco2AI             82.0   90.0
+Green Algorithms  100.0   88.0
+ML CO2 Impact      96.0   88.0
+reference         100.0  100.0
+n gpu 72
+
+## single platform: n=69
+tool
+CarbonTracker        99.0
+CodeCarbon          100.0
+Eco2AI               91.0
+Green Algorithms     96.0
+ML CO2 Impact        94.0
+reference           100.0
+regret {'CarbonTracker': 0.0, 'CodeCarbon': 0.0, 'Eco2AI': 0.0012, 'Green Algorithms': 0.001, 'ML CO2 Impact': 0.001, 'reference': 0.0}
+
+## single platform and batch: n=18
+tool
+CarbonTracker       100.0
+CodeCarbon          100.0
+Eco2AI               89.0
+Green Algorithms    100.0
+ML CO2 Impact       100.0
+reference           100.0
+regret {'CarbonTracker': 0.0, 'CodeCarbon': 0.0, 'Eco2AI': 0.0008, 'Green Algorithms': 0.0, 'ML CO2 Impact': 0.0, 'reference': 0.0}
+range over passes                     min    max
+tool                          
+CarbonTracker      93.0  100.0
+CodeCarbon         99.0  100.0
+Eco2AI             90.0   97.0
+Green Algorithms   88.0   97.0
+ML CO2 Impact      93.0   96.0
+reference         100.0  100.0
+
+## CO2 merged: decisions changed 0
+
+## GPU configs vs NVML-only
+CodeCarbon GPU term / NVML median 1.05 min 1.04 max 1.094
+CodeCarbon spearman vs NVML (GPU, per-inference) 0.984
+Eco2AI spearman vs NVML (GPU, per-inference) 0.977
+CarbonTracker spearman vs NVML (GPU, per-inference) 0.984
+ML CO2 Impact spearman vs NVML (GPU, per-inference) 0.94
+Green Algorithms spearman vs NVML (GPU, per-inference) 0.94
+ref vs NVML spearman 0.983 NVML share of ref median 0.765
+CPU: corr CodeCarbon CPU energy vs run time*? 0.01 CV of implied CPU power; median W 8.03 range 7.93 8.23
+CPU: spearman e_ref vs latency/bs 0.996
+
+## prediction variants (evaluated on mean4; feedback observes the measurements of each pass)
+composite no feedback mean4: correct 18 feasible 98 regret 0.323 E 841.7 | first50 20 last50 16
+   range over passes0-3: 17.0 21.0
+composite feedback mean4: correct 53 feasible 96 regret 0.092 E 395.9 | first50 42 last50 64
+   range over passes0-3: 49.0 53.0
+same no feedback mean4: correct 17 feasible 97 regret 0.314 E 839.3 | first50 20 last50 14
+   range over passes0-3: 16.0 20.0
+same feedback mean4: correct 27 feasible 97 regret 0.175 E 574.0 | first50 22 last50 32
+   range over passes0-3: 24.0 28.000000000000004
+wilson 27 (19, 36)
+wilson 17 (11, 26)
+McNemar same+fb vs composite+fb (6, 32, np.float64(2.4342560209333897e-05))
+McNemar same+fb vs lowest energy (16, 22, np.float64(0.417692190836533))
